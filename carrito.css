@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f2f2f2;
+}
+
+header {
+  background-color: #d86b72;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+}
+
+header .volver {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+header .volver:hover {
+  text-decoration: underline;
+}
+
+.carrito {
+  background-color: white;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.carrito h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.item-carrito {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.item-carrito img {
+  width: 80px;
+  height: 80px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.detalles {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.detalles h3 {
+  margin: 0;
+}
+
+.subtotal {
+  font-weight: bold;
+  color: #333;
+}
+
+.total {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.comprar {
+  background-color: #6d0344;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.comprar:hover {
+  background-color: #c492c1;
+}
+
